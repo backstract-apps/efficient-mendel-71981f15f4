@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: efficient-mendel-71981f15f4-srv
+spec:
+  selector:
+    app: efficient-mendel-71981f15f4
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
